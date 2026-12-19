@@ -1,6 +1,7 @@
 pipeline {
     agent any{
-        stages{
+
+    stages{
 
             // stage 1: Checkout
             stage('checkout'){
