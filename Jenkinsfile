@@ -1,5 +1,5 @@
 pipeline {
-    agent any{
+    agent any
 
     stages{
 
@@ -53,5 +53,4 @@ pipeline {
                 echo 'CI/CD pipeline failed. check console output'
             }
         }
-    }
 }
